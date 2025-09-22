@@ -1,0 +1,154 @@
+
+
+[
+  {
+    "name": "Tamim Iqbal",
+    "id": "1",
+    "img": "https://i.ibb.co.com/TDmBcPjJ/tamim.png",
+    "rating": 4.7,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 45.3,
+    "price": 95000
+  },
+  {
+    "name": "Shakib Al Hasan",
+       "id": "2",
+    "img": "https://i.ibb.co.com/kgn8kFbP/sakib.jpg",
+    "rating": 4.9,
+    "role": "All-rounder",
+    "hand": "Left-hand",
+    "avgRun": 38.5,
+    "price": 120000
+  },
+  {
+    "name": "Mustafizur Rahman",
+       "id": "3",
+    "img": "https://i.ibb.co.com/q3yX3r1W/mostafiz.webp",
+    "rating": 4.6,
+    "role": "Bowling",
+    "hand": "Left-hand",
+    "avgRun": 12.4,
+    "price": 88000
+  },
+  {
+    "name": "Mahmudullah Riyad",
+       "id": "4",
+    "img": "https://i.ibb.co.com/gZZjQw47/mahmudulla-riyad.jpg",
+    "rating": 4.5,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 37.2,
+    "price": 76000
+  },
+  {
+    "name": "Litton Das",
+       "id": "5",
+    "img": "https://i.ibb.co.com/svGwSBtY/Litton-Das.webp",
+    "rating": 4.4,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 41.6,
+    "price": 72000
+  },
+  {
+    "name": "Taskin Ahmed",
+       "id": "6",
+    "img": "https://i.ibb.co.com/JR0gCt82/Taskin-Ahmed.png",
+    "rating": 4.3,
+    "role": "Bowling",
+    "hand": "Right-hand",
+    "avgRun": 14.1,
+    "price": 81000
+  },
+  {
+    "name": "Afif Hossain",
+       "id": "7",
+    "img": "https://i.ibb.co.com/gZq3P32Z/Afif-Hossain.jpg",
+    "rating": 4.2,
+    "role": "All-rounder",
+    "hand": "Left-hand",
+    "avgRun": 28.4,
+    "price": 69000
+  },
+  {
+    "name": "Mehidy Hasan Miraz",
+       "id": "8",
+    "img": "https://i.ibb.co.com/BKLWW5V3/Mehidy-Hasan-Miraz.jpg",
+    "rating": 4.4,
+    "role": "All-rounder",
+    "hand": "Right-hand",
+    "avgRun": 31.7,
+    "price": 85000
+  },
+  {
+    "name": "Rony Talukdar",
+       "id": "9",
+    "img": "https://i.ibb.co.com/ycLR8Ymm/Rony-Talukdar.jpg",
+    "rating": 4.1,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 33.2,
+    "price": 64000
+  },
+  {
+    "name": "Mosaddek Hossain",
+       "id": "10",
+    "img": "https://i.ibb.co.com/DHFGXMXx/Mosaddek-Hossain.jpg",
+    "rating": 4.3,
+    "role": "All-rounder",
+    "hand": "Right-hand",
+    "avgRun": 29.5,
+    "price": 72000
+  },
+  {
+    "name": "Khaled Ahmed",
+       "id": "11",
+    "img": "https://i.ibb.co.com/RGRN9w0Y/Khaled-Ahmed.webp",
+    "rating": 4.2,
+    "role": "Bowling",
+    "hand": "Left-hand",
+    "avgRun": 10.8,
+    "price": 67000
+  },
+  {
+    "name": "Najmul Hossain Shanto",
+       "id": "12",
+    "img": "https://i.ibb.co.com/RTmPGQ8j/Najmul-Hossain-Shanto.jpg",
+    "rating": 4.3,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 36.7,
+    "price": 71000
+  },
+  {
+    "name": "Rubel Hossain",
+       "id": "13",
+    "img": "https://i.ibb.co.com/y9QRPmc/Rubel-Hossain.jpg",
+    "rating": 4.0,
+    "role": "Bowling",
+    "hand": "Right-hand",
+    "avgRun": 8.6,
+    "price": 60000
+  },
+  {
+    "name": "Soumya Sarkar",
+       "id": "14",
+    "img": "https://i.ibb.co.com/rGmM1r5k/Soumya-Sarkar.jpg",
+    "rating": 4.4,
+    "role": "Batting",
+    "hand": "Left-hand",
+    "avgRun": 40.2,
+    "price": 78000
+  },
+  {
+    "name": "Sabbir Rahman",
+       "id": "15",
+    "img": "https://i.ibb.co.com/d0jQkBYv/Sabbir-Rahman.png",
+    "rating": 4.1,
+    "role": "Batting",
+    "hand": "Right-hand",
+    "avgRun": 35.5,
+    "price": 65000
+  }
+]
